@@ -1,0 +1,49 @@
+$ next build
+- info Creating an optimized production build...
+(node:21020) [DEP_WEBPACK_MODULE_UPDATE_HASH] DeprecationWarning: Module.updateHash: Use new ChunkGraph API
+(Use `node --trace-deprecation ...` to show where the warning was created)
+- warn Compiled with warnings
+
+../../node_modules/.pnpm/debug@4.4.3/node_modules/debug/src/node.js
+Module not found: Can't resolve 'supports-color' in 'D:\wpa\wpa_payout\node_modules\.pnpm\debug@4.4.3\node_modules\debug\src'
+
+Import trace for requested module:
+../../node_modules/.pnpm/debug@4.4.3/node_modules/debug/src/node.js
+../../node_modules/.pnpm/debug@4.4.3/node_modules/debug/src/index.js
+../../node_modules/.pnpm/https-proxy-agent@5.0.1/node_modules/https-proxy-agent/dist/agent.js
+../../node_modules/.pnpm/https-proxy-agent@5.0.1/node_modules/https-proxy-agent/dist/index.js
+../../node_modules/.pnpm/axios@1.18.1/node_modules/axios/lib/adapters/http.js
+../../node_modules/.pnpm/axios@1.18.1/node_modules/axios/lib/adapters/adapters.js
+../../node_modules/.pnpm/axios@1.18.1/node_modules/axios/lib/axios.js
+../../node_modules/.pnpm/axios@1.18.1/node_modules/axios/index.js
+./src/utils/apiClient.ts
+./src/app/page.tsx
+
+- info Linting and checking validity of types...
+- info Collecting page data...
+- info Generating static pages (0/4)
+- info Generating static pages (1/4)
+- info Generating static pages (2/4)
+- info Generating static pages (3/4)
+- info Generating static pages (4/4)
+- info Finalizing page optimization...
+
+Route (app)                                Size     First Load JS
+┌ ○ /                                      1.26 kB         105 kB
+└ ○ /dashboard                             1.76 kB         106 kB
++ First Load JS shared by all              78.6 kB
+  ├ chunks/414-64e5be53df362798.js         26.1 kB
+  ├ chunks/7108e500-38fa09b79950a98c.js    50.6 kB
+  ├ chunks/main-app-325d14b3c2564391.js    221 B
+  └ chunks/webpack-004f6e82993b427e.js     1.7 kB
+
+Route (pages)                              Size     First Load JS
+─ ○ /404                                   181 B          75.8 kB
++ First Load JS shared by all              75.6 kB
+  ├ chunks/framework-68728a8c294b981c.js   45.1 kB
+  ├ chunks/main-031101d25c603c97.js        28.7 kB
+  ├ chunks/pages/_app-38e660bee86b4fe5.js  195 B
+  └ chunks/webpack-004f6e82993b427e.js     1.7 kB
+
+○  (Static)  automatically rendered as static HTML (uses no initial props)
+

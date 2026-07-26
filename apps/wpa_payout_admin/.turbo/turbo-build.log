@@ -1,0 +1,73 @@
+$ next build
+- info Creating an optimized production build...
+(node:21876) [DEP_WEBPACK_MODULE_UPDATE_HASH] DeprecationWarning: Module.updateHash: Use new ChunkGraph API
+(Use `node --trace-deprecation ...` to show where the warning was created)
+- warn Compiled with warnings
+
+../../node_modules/.pnpm/debug@4.4.3/node_modules/debug/src/node.js
+Module not found: Can't resolve 'supports-color' in 'D:\wpa\wpa_payout\node_modules\.pnpm\debug@4.4.3\node_modules\debug\src'
+
+Import trace for requested module:
+../../node_modules/.pnpm/debug@4.4.3/node_modules/debug/src/node.js
+../../node_modules/.pnpm/debug@4.4.3/node_modules/debug/src/index.js
+../../node_modules/.pnpm/https-proxy-agent@5.0.1/node_modules/https-proxy-agent/dist/agent.js
+../../node_modules/.pnpm/https-proxy-agent@5.0.1/node_modules/https-proxy-agent/dist/index.js
+../../node_modules/.pnpm/axios@1.18.1/node_modules/axios/lib/adapters/http.js
+../../node_modules/.pnpm/axios@1.18.1/node_modules/axios/lib/adapters/adapters.js
+../../node_modules/.pnpm/axios@1.18.1/node_modules/axios/lib/axios.js
+../../node_modules/.pnpm/axios@1.18.1/node_modules/axios/index.js
+./src/utils/apiClient.ts
+./src/app/audit-logs/page.tsx
+
+- info Linting and checking validity of types...
+- info Collecting page data...
+- info Generating static pages (0/28)
+- info Generating static pages (7/28)
+- info Generating static pages (14/28)
+- info Generating static pages (21/28)
+- info Generating static pages (28/28)
+- info Finalizing page optimization...
+
+Route (app)                                Size     First Load JS
+┌ ○ /                                      890 B          79.5 kB
+├ ○ /admin-users                           2.48 kB         114 kB
+├ ○ /approvals                             2.46 kB         114 kB
+├ ○ /audit-logs                            2.68 kB         114 kB
+├ ○ /auth/sign-in                          3.27 kB         107 kB
+├ ○ /beneficiaries                         2.48 kB         114 kB
+├ ○ /compliance                            2.48 kB         114 kB
+├ ○ /country-routing                       2.48 kB         114 kB
+├ ○ /dashboard                             13 kB           125 kB
+├ ○ /fees-limits                           2.48 kB         114 kB
+├ ○ /ledger                                2.67 kB         114 kB
+├ ○ /notifications                         2.48 kB         114 kB
+├ ○ /payout-batches                        2.64 kB         114 kB
+├ ○ /payout-methods                        2.48 kB         114 kB
+├ ○ /payout-orders                         2.48 kB         114 kB
+├ ○ /provider-credentials                  2.48 kB         114 kB
+├ ○ /provider-health                       2.48 kB         114 kB
+├ ○ /providers                             2.64 kB         114 kB
+├ ○ /reconciliation                        2.48 kB         114 kB
+├ ○ /reports                               2.48 kB         114 kB
+├ ○ /risk-reviews                          2.48 kB         114 kB
+├ ○ /roles-permissions                     2.48 kB         114 kB
+├ ○ /schedules                             2.48 kB         114 kB
+├ ○ /security-events                       2.72 kB         114 kB
+├ ○ /system-settings                       2.48 kB         114 kB
+└ ○ /withdrawals                           2.7 kB          114 kB
++ First Load JS shared by all              78.6 kB
+  ├ chunks/414-2cca94f2e3e369c6.js         26.1 kB
+  ├ chunks/7108e500-aebe10a311d3e9f3.js    50.6 kB
+  ├ chunks/main-app-8c49bf1cbbd6b972.js    221 B
+  └ chunks/webpack-b64eb57edb407450.js     1.76 kB
+
+Route (pages)                              Size     First Load JS
+─ ○ /404                                   181 B          75.8 kB
++ First Load JS shared by all              75.7 kB
+  ├ chunks/framework-68728a8c294b981c.js   45.1 kB
+  ├ chunks/main-031101d25c603c97.js        28.7 kB
+  ├ chunks/pages/_app-38e660bee86b4fe5.js  195 B
+  └ chunks/webpack-b64eb57edb407450.js     1.76 kB
+
+○  (Static)  automatically rendered as static HTML (uses no initial props)
+
