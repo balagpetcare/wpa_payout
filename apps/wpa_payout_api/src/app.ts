@@ -11,8 +11,25 @@ import jwt from 'jsonwebtoken'
 
 const JWT_SECRET = process.env.JWT_SECRET || 'wpa_payout_super_secret_jwt_key_2026_dev!'
 
+const isDev = process.env.NODE_ENV === 'development' || !process.env.NODE_ENV
+
 const app = fastify({
-  logger: { level: 'info' }
+  logger: isDev
+    ? {
+        level: 'info',
+        transport: {
+          target: 'pino-pretty',
+          options: {
+            colorize: true,
+            translateTime: 'SYS:HH:MM:ss.l',
+            levelFirst: true,
+            singleLine: false,
+            ignore: 'pid,hostname',
+            messageFormat: '[wpa_payout_api] {msg}'
+          }
+        }
+      }
+    : { level: 'info' }
 })
 
 app.register(helmet)
